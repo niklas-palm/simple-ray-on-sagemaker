@@ -1,0 +1,6 @@
+# SageMaker SDK for job execution
+sagemaker>=2.100.0
+boto3>=1.26.0
+
+# For local testing
+pandas>=1.5.0
